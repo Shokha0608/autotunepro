@@ -77,14 +77,19 @@
                     <div>
                         <span class="tag">1-BOSQICH • BETA</span>
                         <h3>AutoTune Pro v1.1.0 (Beta)</h3>
-                        <p class="muted-text">Dasturning birinchi ommaviy sinov talqini. Fayllar yuklangandan so‘ng shu yerdan yuklab olinadi.</p>
+                        <p class="muted-text">Dasturning birinchi ommaviy sinov talqini.</p>
                         <ul>
                             <li>✓ Asosiy ECU fayl tahlili va HEX ko‘rish</li>
                             <li>✓ Zaxira nusxa (Backup) yaratish</li>
                             <li>✓ Tungi va kunduzgi ishchi rejim</li>
                         </ul>
                     </div>
-                    <button type="button" class="btn btn-p full-w" onclick="openModal('Beta v1.1.0')">⬇ Beta versiyani yuklab olish</button>
+
+                    <a href="https://github.com/Shokha0608/autotunepro/releases/download/v1.1.0/AutoTunePro.exe"
+                       class="btn btn-p full-w"
+                       download>
+                       ⬇ Beta versiyani yuklab olish
+                    </a>
                 </div>
 
                 <div class="dl-card">
@@ -104,14 +109,6 @@
         </section>
     </main>
 
-    <div id="infoModal" class="modal" onclick="closeModal(event)">
-        <div class="m-card">
-            <h3 id="mTitle">Tez orada joylanadi</h3>
-            <p>Hozirda dastur fayllari serverga yuklanmoqda. Tez orada shu tugma orqali to‘g‘ridan-to‘g‘ri yuklab olishingiz mumkin bo‘ladi!</p>
-            <button type="button" class="btn btn-p full-w" onclick="document.getElementById('infoModal').classList.remove('open')">Tushunarli</button>
-        </div>
-    </div>
-
     <footer class="foot">
         <div class="wrap"><strong>AutoTune Pro</strong> — Drive Smarter. Tune Better. &copy; 2026</div>
     </footer>
@@ -119,18 +116,12 @@
     <script>
         const themeBtn = document.getElementById('themeBtn');
         const html = document.documentElement;
+
         themeBtn.onclick = () => {
             const isDark = html.getAttribute('data-theme') === 'dark';
             html.setAttribute('data-theme', isDark ? 'light' : 'dark');
             themeBtn.textContent = isDark ? '🌙 Tungi' : '☀️ Kunduzgi';
         };
-        function openModal(ver) {
-            document.getElementById('mTitle').textContent = ver + ' — Tez orada joylanadi';
-            document.getElementById('infoModal').classList.add('open');
-        }
-        function closeModal(e) {
-            if (e.target.id === 'infoModal') e.target.classList.remove('open');
-        }
     </script>
 </body>
 </html>
