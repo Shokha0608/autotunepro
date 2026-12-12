@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoTune Pro — ECU Intelligence & Calibration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="nav">
+        <div class="wrap nav-in">
+            <a href="#" class="logo">◈ AutoTune<b>Pro</b></a>
+            <div class="nav-r">
+                <button type="button" id="themeBtn" class="btn btn-s">☀️ Kunduzgi</button>
+                <a href="#download" class="btn btn-p">Yuklab olish</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section class="hero">
+            <div>
+                <div class="tag"><i></i> BETA v1.1.0 TAYYORLANMOQDA</div>
+                <h1>Avtomobil ECU tizimi uchun <span>aqlli ishchi muhit</span></h1>
+                <p>Proshivka fayllarini xavfsiz tekshirish, 2D/3D kalibrlash xaritalarini tahlil qilish va HEX-kodlar bilan ishlash uchun yaratilgan professional dastur.</p>
+                <div class="hero-btns">
+                    <a href="#download" class="btn btn-p">Versiyalarni ko‘rish</a>
+                    <a href="#features" class="btn btn-s">Imkoniyatlar</a>
+                </div>
+            </div>
+
+            <div class="monitor">
+                <div class="mon-top">
+                    <span>ECU_TELEMETRY_STREAM</span>
+                    <span class="status-ok">● STANDBY</span>
+                </div>
+                <div class="wave-box">
+                    <svg class="wave" viewBox="0 0 300 70">
+                        <polyline points="0,35 40,35 55,10 70,60 85,20 100,45 115,35 170,35 185,8 200,62 215,25 230,35 300,35"/>
+                    </svg>
+                </div>
+                <div class="metrics">
+                    <div class="m-box"><small>ECU MODE</small><strong>READY</strong></div>
+                    <div class="m-box"><small>CHECKSUM</small><strong>AUTO</strong></div>
+                    <div class="m-box"><small>BACKUP</small><strong>SAFE</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="sec">
+            <h2 class="sec-h">Asosiy modullar</h2>
+            <div class="bento">
+                <div class="b-card wide">
+                    <h3>01. ECU & HEX File Inspector</h3>
+                    <p>Avtomobil boshqaruv bloki proshivkasini baytma-bayt tahlil qilish, tuzilmasini tekshirish va xatoliklarni oldindan aniqlash imkoniyati.</p>
+                </div>
+                <div class="b-card">
+                    <h3>02. 1-Klik Backup</h3>
+                    <p>Har qanday o‘zgarishdan oldin asl zavod faylini xavfsiz saqlash.</p>
+                </div>
+                <div class="b-card">
+                    <h3>03. 2D / 3D Maps</h3>
+                    <p>Kalibrlash jadvallarini vizual grafiklarda ko‘rish va solishtirish.</p>
+                </div>
+                <div class="b-card wide">
+                    <h3>04. Tizim diagnostikasi</h3>
+                    <p>Datchiklar holati, xotira bloklari va dasturiy moslikni tezkor tekshiruvchi yengil va qulay interfeys.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="download" class="sec">
+            <h2 class="sec-h">Yuklab olish bo‘limi</h2>
+            <div class="dl-grid">
+                <div class="dl-card active">
+                    <div>
+                        <span class="tag">1-BOSQICH • BETA</span>
+                        <h3>AutoTune Pro v1.1.0 (Beta)</h3>
+                        <p class="muted-text">Dasturning birinchi ommaviy sinov talqini. Fayllar yuklangandan so‘ng shu yerdan yuklab olinadi.</p>
+                        <ul>
+                            <li>✓ Asosiy ECU fayl tahlili va HEX ko‘rish</li>
+                            <li>✓ Zaxira nusxa (Backup) yaratish</li>
+                            <li>✓ Tungi va kunduzgi ishchi rejim</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="btn btn-p full-w" onclick="openModal('Beta v1.1.0')">⬇ Beta versiyani yuklab olish</button>
+                </div>
+
+                <div class="dl-card">
+                    <div>
+                        <span class="tag tag-dim">2-BOSQICH • ORIGINAL</span>
+                        <h3>AutoTune Pro (Original Release)</h3>
+                        <p class="muted-text">To‘liq yakunlangan rasmiy versiya. Beta sinovlardan so‘ng saytga joylanadi.</p>
+                        <ul>
+                            <li>○ Jonli ECU ulanishi va diagnostika</li>
+                            <li>○ Avtomatik Checksum tuzatish</li>
+                            <li>○ Kengaytirilgan avtomobillar bazasi</li>
+                        </ul>
+                    </div>
+                    <button type="button" class="btn btn-off" disabled>Original versiya tayyorlanmoqda</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="infoModal" class="modal" onclick="closeModal(event)">
+        <div class="m-card">
+            <h3 id="mTitle">Tez orada joylanadi</h3>
+            <p>Hozirda dastur fayllari serverga yuklanmoqda. Tez orada shu tugma orqali to‘g‘ridan-to‘g‘ri yuklab olishingiz mumkin bo‘ladi!</p>
+            <button type="button" class="btn btn-p full-w" onclick="document.getElementById('infoModal').classList.remove('open')">Tushunarli</button>
+        </div>
+    </div>
+
+    <footer class="foot">
+        <div class="wrap"><strong>AutoTune Pro</strong> — Drive Smarter. Tune Better. &copy; 2026</div>
+    </footer>
+
+    <script>
+        const themeBtn = document.getElementById('themeBtn');
+        const html = document.documentElement;
+        themeBtn.onclick = () => {
+            const isDark = html.getAttribute('data-theme') === 'dark';
+            html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+            themeBtn.textContent = isDark ? '🌙 Tungi' : '☀️ Kunduzgi';
+        };
+        function openModal(ver) {
+            document.getElementById('mTitle').textContent = ver + ' — Tez orada joylanadi';
+            document.getElementById('infoModal').classList.add('open');
+        }
+        function closeModal(e) {
+            if (e.target.id === 'infoModal') e.target.classList.remove('open');
+        }
+    </script>
+</body>
+</html>
